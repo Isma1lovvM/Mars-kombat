@@ -1,0 +1,294 @@
+.coinImg {
+  width: 66px;
+}
+
+.value {
+  font-size: 50px;
+  font-weight: 700;
+  color: white;
+}
+
+.box {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  justify-content: center;
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+  gap: 10px;
+}
+
+.coinBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cosmoBtn {
+  border-radius: 50%;
+  margin-top: 100px;
+  border: 1px solid transparent;
+}
+
+.cosmoBtn:active {
+  transform: scale(0.99);
+}
+
+
+.btnImg {
+  width: 25px;
+}
+
+.twice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: transparent;
+}
+
+.navBox {
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+.updateBtn {
+  width: 150px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  row-gap: 8px;
+  cursor: pointer;
+  background-color: rgba(50, 54, 60, 1);
+  border: none;
+  padding: 8px 30px;
+}
+
+.updateBtn1 {
+  width: 150px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  row-gap: 8px;
+  cursor: pointer;
+  background-color: rgba(50, 54, 60, 1);
+  border: none;
+  padding: 8px 30px;
+}
+
+.updateBtn2 {
+  width: 150px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  row-gap: 8px;
+  cursor: pointer;
+  background-color: rgba(50, 54, 60, 1);
+  border: none;
+  padding: 8px 30px;
+}
+
+.btnValue , .btnImg , .btnText , .btnText1 , .btnText2 {
+  background-color: transparent;
+}
+
+.btnText {
+  color: rgba(247, 152, 65, 1);
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.btnText1 {
+  color: rgba(111, 114, 226, 1);
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.btnText2 {
+  color: rgba(132, 203, 105, 1);
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.btnValue {
+  color: white; 
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.energyBox {
+  margin-top: 50px;
+  width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.energy {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 5px;
+}
+
+.allEnergy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+.defaultE {
+  color: rgb(254, 236, 227);
+}
+
+.minusE {
+  color: white;
+}
+
+.boost {
+  color: white;
+}
+
+.airdropBtn {
+  border-radius: 50%;
+  background-color: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.airderopImg {
+  background-color: transparent;
+}
+
+.footerBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 500px;
+  flex-direction: column;
+  margin-top: 25px;
+  border-radius: 10px;
+  background-color: #32363c;
+}
+
+.imgs {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-evenly;
+  border-radius: 10px;
+  padding: 10px 0;
+  background-color: #32363c;
+}
+
+.btn1 {
+  color: yellow;
+  width: 50px;
+  height: 50px;
+  border-radius: 25%;
+  font-size: 22px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn2 {
+  color: rgba(132, 203, 105, 1);
+  width: 50px;
+  height: 50px;
+  border-radius: 25%;
+  font-size: 22px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn3 {
+  color: rgb(190, 190, 190);
+  width: 50px;
+  height: 50px;
+  border-radius: 25%;
+  font-size: 22px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn4 {
+  width: 50px;
+  height: 50px;
+  border-radius: 25%;
+  font-size: 22px;
+  border: none;
+  color: rgb(255, 200, 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn5 {
+  color: rgba(111, 114, 226, 1);
+  width: 50px;
+  height: 50px;
+  border-radius: 25%;
+  font-size: 22px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.texts {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 500px;
+  gap: 20px;
+}
+
+.boxBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  flex-direction: column;
+  font-size: 12px;
+  border-radius: 10px;
+}
+
+.boxBtn > p {
+  color: gray;
+  margin-bottom: 5px;
+}
+
+.boxBtnAir {
+  font-size: 12px;
+  color: gray;  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: transparent;
+}
+
+.boxBtnAir > p {
+  background-color: transparent;
+}
